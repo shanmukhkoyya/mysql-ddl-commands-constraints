@@ -43,11 +43,11 @@ RENAME TABLE Location TO Locations;
 
 show tables;
 
-TRUNCATE TABLE employees;
+TRUNCATE TABLE Employees;
 
 show tables;
 
-DROP TABLE employees;
+DROP TABLE Employees;
 
 show tables;
 
