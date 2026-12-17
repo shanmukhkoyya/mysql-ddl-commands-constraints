@@ -3,6 +3,8 @@
 > [!CAUTION]
 > The scripts contain `DROP DATABASE`, `DROP TABLE` and `TRUNCATE`. Run only in a disposable MySQL environment. Never use production or important data.
 
+[**Read the one-page project report (PDF)**](docs/Project_Report.pdf)
+
 ## Relational blueprint
 ```mermaid
 erDiagram
